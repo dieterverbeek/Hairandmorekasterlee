@@ -88,6 +88,13 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0}
   stroke: #fff;
   stroke-width: 2;
 }
+
+.insta h2 {
+  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+  max-width: 32ch; /* Zorgt dat de langere zin mooi verdeeld wordt over 2 regels */
+  margin-inline: auto; /* Houdt de kop netjes gecentreerd als je max-width gebruikt */
+}
+
 .gallery{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:1.2rem;align-items:end}
 .gallery .arch:nth-child(2){aspect-ratio:3/4.4}.gallery .arch:nth-child(1),.gallery .arch:nth-child(3){aspect-ratio:3/3.6}
 .book{background:var(--forest);color:var(--onforest);text-align:center;position:relative;overflow:hidden}
